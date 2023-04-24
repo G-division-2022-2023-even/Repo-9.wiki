@@ -47,7 +47,7 @@ The automatic brick placing process can be defined as the use of automated equip
 |2|The size of the product must be Small as much as possible|
 |3|The product should be Portable|
 |4|The power consumed must be low |
-|5|Machine should be User-friendly.|
+|5|Machine should be User-friendly and work fast|
 # 1.4  Identifying Constraints
 |S.No|Constraints|
 |----|-----------|
